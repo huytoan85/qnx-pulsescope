@@ -1,0 +1,8 @@
+{"seq":1,"channel":"can_gateway","event":"MsgSendPulse","client_prio":22,"server_prio":22,"inherited_prio":22,"latency_us":118.4,"budget_us":250.0}
+{"seq":2,"channel":"can_gateway","event":"MsgSendPulse","client_prio":22,"server_prio":22,"inherited_prio":22,"latency_us":278.9,"budget_us":250.0}
+{"seq":3,"channel":"watchdog_hb","event":"MsgSendPulse","client_prio":30,"server_prio":30,"inherited_prio":30,"latency_us":312.5,"budget_us":250.0}
+{"seq":4,"channel":"can_gateway","event":"MsgSend","client_prio":22,"server_prio":22,"inherited_prio":22,"latency_us":395.2,"budget_us":250.0}
+{"seq":5,"channel":"watchdog_hb","event":"MsgSendPulse","client_prio":30,"server_prio":30,"inherited_prio":30,"latency_us":642.0,"budget_us":250.0}
+{"seq":6,"channel":"ctrl_loop_1khz","event":"MsgSend","client_prio":24,"server_prio":24,"inherited_prio":24,"latency_us":194.3,"budget_us":250.0}
+{"seq":7,"channel":"watchdog_hb","event":"MsgSendPulse","client_prio":30,"server_prio":30,"inherited_prio":30,"latency_us":418.7,"budget_us":250.0}
+{"seq":8,"channel":"ctrl_loop_1khz","event":"MsgSend","client_prio":24,"server_prio":24,"inherited_prio":24,"latency_us":112.0,"budget_us":250.0}
