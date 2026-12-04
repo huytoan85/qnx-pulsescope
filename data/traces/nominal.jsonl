@@ -1,0 +1,12 @@
+{"seq":1,"channel":"ctrl_loop_1khz","event":"MsgSend","client_prio":24,"server_prio":24,"inherited_prio":24,"latency_us":42.1,"budget_us":250.0}
+{"seq":2,"channel":"ctrl_loop_1khz","event":"MsgSend","client_prio":24,"server_prio":24,"inherited_prio":24,"latency_us":48.4,"budget_us":250.0}
+{"seq":3,"channel":"imu_sensor_bus","event":"MsgSendPulse","client_prio":28,"server_prio":28,"inherited_prio":28,"latency_us":31.5,"budget_us":250.0}
+{"seq":4,"channel":"ctrl_loop_1khz","event":"MsgSend","client_prio":24,"server_prio":24,"inherited_prio":24,"latency_us":54.8,"budget_us":250.0}
+{"seq":5,"channel":"imu_sensor_bus","event":"MsgSendPulse","client_prio":28,"server_prio":28,"inherited_prio":28,"latency_us":35.0,"budget_us":250.0}
+{"seq":6,"channel":"actuator_pwm","event":"MsgSend","client_prio":26,"server_prio":26,"inherited_prio":26,"latency_us":62.3,"budget_us":250.0}
+{"seq":7,"channel":"ctrl_loop_1khz","event":"MsgSend","client_prio":24,"server_prio":24,"inherited_prio":24,"latency_us":59.1,"budget_us":250.0}
+{"seq":8,"channel":"imu_sensor_bus","event":"MsgSendPulse","client_prio":28,"server_prio":28,"inherited_prio":28,"latency_us":38.9,"budget_us":250.0}
+{"seq":9,"channel":"actuator_pwm","event":"MsgSend","client_prio":26,"server_prio":26,"inherited_prio":26,"latency_us":71.4,"budget_us":250.0}
+{"seq":10,"channel":"ctrl_loop_1khz","event":"MsgSend","client_prio":24,"server_prio":24,"inherited_prio":24,"latency_us":64.2,"budget_us":250.0}
+{"seq":11,"channel":"actuator_pwm","event":"MsgSend","client_prio":26,"server_prio":26,"inherited_prio":26,"latency_us":83.6,"budget_us":250.0}
+{"seq":12,"channel":"ctrl_loop_1khz","event":"MsgSend","client_prio":24,"server_prio":24,"inherited_prio":24,"latency_us":51.7,"budget_us":250.0}
